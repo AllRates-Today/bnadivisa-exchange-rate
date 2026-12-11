@@ -32,32 +32,32 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by Banco de la Nación Argentina (divisa rates) — 22 rates. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-11 by Banco de la Nación Argentina (divisa rates) — 22 rates. Updated 2026-12-11.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ARS | buy | 1053.1595 |
-| AUD | ARS | sell | 1062.27 |
-| CAD | ARS | buy | 1123.825624 |
-| CAD | ARS | sell | 1131.773672 |
-| CHF | ARS | buy | 1872.43502 |
-| CHF | ARS | sell | 1885.398859 |
-| CNY | ARS | buy | 237.2345241 |
-| CNY | ARS | sell | 249.0962503 |
-| DKK | ARS | buy | 233.210516 |
-| DKK | ARS | sell | 236.107703 |
-| EUR | ARS | buy | 1744.6344 |
-| EUR | ARS | sell | 1758.4028 |
-| GBP | ARS | buy | 2092.0718 |
-| GBP | ARS | sell | 2108.5856 |
-| JPY | ARS | buy | 10.015326 |
-| JPY | ARS | sell | 10.088771 |
-| NOK | ARS | buy | 162.801269 |
-| NOK | ARS | sell | 165.287252 |
-| SEK | ARS | buy | 154.178624 |
-| SEK | ARS | sell | 156.649305 |
-| USD | ARS | buy | 1619 |
-| USD | ARS | sell | 1628 |
+| AUD | ARS | buy | 1054.944 |
+| AUD | ARS | sell | 1064.0628 |
+| CAD | ARS | buy | 1126.319021 |
+| CAD | ARS | sell | 1134.278864 |
+| CHF | ARS | buy | 1877.283789 |
+| CHF | ARS | sell | 1890.274012 |
+| CNY | ARS | buy | 237.238601 |
+| CNY | ARS | sell | 249.1005311 |
+| DKK | ARS | buy | 233.108758 |
+| DKK | ARS | sell | 236.005278 |
+| EUR | ARS | buy | 1743.93 |
+| EUR | ARS | sell | 1757.691 |
+| GBP | ARS | buy | 2089.638 |
+| GBP | ARS | sell | 2106.1341 |
+| JPY | ARS | buy | 10.033935 |
+| JPY | ARS | sell | 10.107467 |
+| NOK | ARS | buy | 162.054342 |
+| NOK | ARS | sell | 164.535387 |
+| SEK | ARS | buy | 154.430399 |
+| SEK | ARS | sell | 156.903242 |
+| USD | ARS | buy | 1620 |
+| USD | ARS | sell | 1629 |
 
 </details>
 
